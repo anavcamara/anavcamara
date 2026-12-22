@@ -1,9 +1,9 @@
 <h1 align="center">Hi there, i'm Ana Luiza! </h1>
 
 <p align="center">
-  💻 Computer Science student at CESAR School  
-  🎨 Front-end Developer | UI/UX Enthusiast  
-  🌐 Building digital experiences with purpose
+  Computer Science student at CESAR School  
+  Front-end Developer | UI/UX Enthusiast  
+  Building digital experiences with purpose
 </p>
 
 ---
@@ -22,16 +22,16 @@ I enjoy turning ideas into functional interfaces, always focusing on **usability
 
 ---
 
-## 🚀 What I Do
+## What I Do
 
-- 💻 Front-end development with HTML, CSS and JavaScript  
-- 🎨 UI/UX design and interface prototyping  
-- 🧠 Problem solving through code  
-- 📚 Continuous learning through academic and personal projects  
+- Front-end development with HTML, CSS and JavaScript  
+- UI/UX design and interface prototyping  
+- Problem solving through code  
+- Continuous learning through academic and personal projects  
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=white"/>
@@ -44,7 +44,7 @@ I enjoy turning ideas into functional interfaces, always focusing on **usability
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
 ### • Jornal do Commercio Redesign
 A UX/UI redesign project focused on improving the experience of a news platform, enhancing navigation and usability.
@@ -72,10 +72,10 @@ A narrative game built in Bitsy exploring the history of computing in an interac
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
-- 📧 Email: anacamaradev@gmail.com  
-- 💼 LinkedIn: https://www.linkedin.com/in/analuiza-camara  
+- Email: anacamaradev@gmail.com  
+- LinkedIn: https://www.linkedin.com/in/analuiza-camara  
 ---
 
 <p align="center">
